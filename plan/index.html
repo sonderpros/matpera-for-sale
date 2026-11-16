@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תרשים המתפרה</title>
+<meta property="og:image" content="https://sonderpros.github.io/matpera-for-sale/og-image.jpg">
+<style>
+:root{--bg:#faf7f2;--ink:#2b2622;--muted:#7a6f66;--wall:#3b332d;--accent:#e85d3f;--zone:#fff;--line:#d9cfc4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Assistant","Arial Hebrew",Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:26px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 16px;font-size:15px}
+svg{width:100%;max-width:520px;margin:0 auto;height:auto;display:block;background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.z{fill:#f3ece4;stroke:var(--line);stroke-width:2}
+.lbl{font-size:26px;fill:var(--ink);font-weight:700;text-anchor:middle}
+.sm{font-size:20px;fill:var(--muted);text-anchor:middle}
+.dot{cursor:pointer}
+.dot circle{fill:var(--accent);stroke:#fff;stroke-width:4}
+.dot text{fill:#fff;font-size:20px;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.dot:hover circle,.dot.on circle{fill:#b8401f}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.view{margin-top:16px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.view img{width:100%;display:block;max-height:70vh;object-fit:cover}
+.cap{padding:12px 16px;font-size:17px;font-weight:700}
+.nav{display:flex;gap:8px;padding:0 16px 14px}
+.nav button{flex:1;padding:10px;border:0;border-radius:10px;background:#f1e9df;font-size:16px;font-family:inherit;cursor:pointer}
+.facts{margin-top:18px;background:#fff;border-radius:14px;padding:14px 16px;line-height:1.7;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.back{display:inline-block;margin-bottom:12px;color:var(--accent);font-weight:700;text-decoration:none}
+.facts b{color:var(--accent)}
+.m rect{fill:#f59e0b;stroke:#7a4a06;stroke-width:2}.m text{font-size:20px;text-anchor:middle;dominant-baseline:central}
+.legend{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:10px;font-size:14px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:6px}.legend i{display:inline-block;width:22px;height:14px;border-radius:4px}
+.lt{background:repeating-linear-gradient(90deg,#e85d3f 0 5px,#3f8fd8 5px 10px,#f2b632 10px 15px,#4fae6a 15px 20px)}.lm{background:#f59e0b}.lr{background:#9fd3ef}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../">→ חזרה לעמוד המכירה</a>
+  <h1>סיור במתפרת התיקונים · סירקין 5, גבעתיים</h1>
+  <p class="sub">לחצו על מספר בתרשים כדי לראות את הפינה הזאת במקום</p>
+
+  <svg viewBox="0 0 720 1000" role="img" aria-label="תרשים המקום">
+    <defs><pattern id="thr" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#f6d6c8"/><circle cx="5" cy="5" r="4" fill="#e85d3f"/><circle cx="12" cy="12" r="4" fill="#3f8fd8"/><circle cx="12" cy="4" r="3" fill="#f2b632"/><circle cx="4" cy="12" r="3" fill="#4fae6a"/></pattern></defs>
+    <rect x="20" y="20" width="680" height="960" fill="none" stroke="var(--wall)" stroke-width="10"/>
+    <rect x="60" y="970" width="240" height="20" fill="#cfe6f2"/>
+    <rect x="320" y="970" width="90" height="20" fill="#fff"/>
+    <text x="180" y="955" class="sm">חלון ראווה לרחוב</text>
+    <text x="365" y="955" class="sm">כניסה</text>
+
+    <!-- thread wall: whole left wall + left part of back wall -->
+    <rect x="25" y="25" width="26" height="920" fill="url(#thr)"/>
+    <rect x="25" y="25" width="395" height="26" fill="url(#thr)"/>
+
+    <!-- sewing tables -->
+    <rect x="140" y="58" width="280" height="62" rx="6" class="z"/>
+    <rect x="58" y="210" width="240" height="160" rx="6" class="z"/>
+    <rect x="58" y="440" width="240" height="160" rx="6" class="z"/>
+    <rect x="58" y="690" width="230" height="140" rx="6" class="z"/>
+    <text x="250" y="295" class="sm">עמדות תפירה</text>
+    <text x="250" y="525" class="sm">עמדות תפירה</text>
+    <text x="235" y="770" class="sm">עמדות תפירה</text>
+
+    <!-- big drafting table -->
+    <rect x="325" y="215" width="255" height="170" rx="10" class="z"/>
+    <text x="452" y="290" class="lbl">שולחן גדול</text>
+    <text x="452" y="322" class="sm">לגזירה ושרטוט</text>
+
+    <!-- desk + AC -->
+    <rect x="440" y="30" width="160" height="165" class="z"/>
+    <text x="520" y="95" class="lbl">שולחן עבודה</text>
+    <text x="520" y="127" class="lbl">ומזגן</text>
+
+    <!-- fitting rooms -->
+    <rect x="615" y="30" width="80" height="380" class="z"/>
+    <line x1="615" y1="220" x2="695" y2="220" stroke="var(--line)" stroke-width="2"/>
+    <text x="655" y="125" class="lbl" transform="rotate(-90 655 125)">תא מדידה</text>
+    <text x="655" y="315" class="lbl" transform="rotate(-90 655 315)">תא מדידה</text>
+
+    <!-- mirror -->
+    <rect x="682" y="430" width="13" height="100" fill="#9fd3ef" stroke="#5aa9d6" stroke-width="2"/>
+    <text x="640" y="485" class="sm">מראה</text>
+
+    <!-- counter -->
+    <rect x="430" y="560" width="265" height="415" class="z"/>
+    <text x="562" y="740" class="lbl">דלפק קבלת</text>
+    <text x="562" y="772" class="lbl">לקוחות</text>
+    <text x="562" y="810" class="sm">מתלה הזמנות מוכנות</text>
+    <text x="562" y="836" class="sm">ומגירות</text>
+
+    <g class="m"><rect x="254" y="71" width="52" height="34" rx="9"/><text x="280" y="88">🧵</text></g><g class="m"><rect x="182" y="233" width="52" height="34" rx="9"/><text x="208" y="250">🧵</text></g><g class="m"><rect x="172" y="313" width="52" height="34" rx="9"/><text x="198" y="330">🧵</text></g><g class="m"><rect x="157" y="453" width="52" height="34" rx="9"/><text x="183" y="470">🧵</text></g><g class="m"><rect x="148" y="543" width="52" height="34" rx="9"/><text x="174" y="560">🧵</text></g><g class="m"><rect x="148" y="698" width="52" height="34" rx="9"/><text x="174" y="715">🧵</text></g><g class="m"><rect x="134" y="783" width="52" height="34" rx="9"/><text x="160" y="800">🧵</text></g>
+
+    <g class="dot" data-i="0"><circle cx="370" cy="880" r="26"/><text x="370" y="880">1</text></g>
+    <g class="dot" data-i="1"><circle cx="350" cy="430" r="26"/><text x="350" y="430">2</text></g>
+    <g class="dot" data-i="2"><circle cx="640" cy="620" r="26"/><text x="640" y="620">3</text></g>
+    <g class="dot" data-i="3"><circle cx="575" cy="450" r="26"/><text x="575" y="450">4</text></g>
+    <g class="dot" data-i="4"><circle cx="350" cy="640" r="26"/><text x="350" y="640">5</text></g>
+    <g class="dot" data-i="5"><circle cx="300" cy="165" r="26"/><text x="300" y="165">6</text></g>
+    <g class="dot" data-i="6"><circle cx="470" cy="175" r="26"/><text x="470" y="175">7</text></g>
+  </svg>
+  <div class="legend"><span><i class="lt"></i>קיר חוטים</span><span><i class="lm"></i>מכונת תפירה</span><span><i class="lr"></i>מראה</span></div>
+  <p class="note">תרשים להמחשה בלבד, לא בקנה מידה. המיקומים בקירוב.</p>
+
+  <div class="view">
+    <img id="img" src="img/p1.jpg" alt="">
+    <div class="cap" id="cap"></div>
+    <div class="nav"><button id="prev">→ הקודם</button><button id="next">הבא ←</button></div>
+  </div>
+
+  <div class="facts">
+    <b>מתפרת תיקונים למכירה</b> · התופרת עובדת במקום 10 שנים · כ-1,400 לקוחות קיימים, לקוחות נכנסים כל יום ·
+    מקום גדול ונעים, בקלות 3–4 עמדות עבודה · כל הציוד כלול · 4.8 בגוגל (136 ביקורות) · ליד סביח עובד<br>
+    📞 לפרטים: איגור, בעלה של התופרת – <a href="tel:0545479960">054-547-9960</a>
+  </div>
+</div>
+<script>
+const P=[
+ ["img/p1.jpg","1 · חדר העבודה – מבט מהכניסה"],
+ ["img/p2.jpg","2 · עמדות התפירה לאורך הקיר"],
+ ["img/p3.jpg","3 · מתלה הזמנות מוכנות – לקוחות נכנסים כל יום"],
+ ["img/p4.jpg","4 · שולחן העבודה ותאי המדידה"],
+ ["img/p5.jpg","5 · המכונות – כל הציוד כלול"],
+ ["img/p6.jpg","6 · קיר החוטים"],
+ ["img/p7.jpg","7 · פינת העבודה והמזגן"]];
+let i=0;const img=document.getElementById('img'),cap=document.getElementById('cap'),dots=[...document.querySelectorAll('.dot')];
+function show(n){i=(n+P.length)%P.length;img.src=P[i][0];cap.textContent=P[i][1];dots.forEach(d=>d.classList.toggle('on',+d.dataset.i===i));}
+dots.forEach(d=>d.addEventListener('click',()=>{show(+d.dataset.i);img.scrollIntoView({behavior:'smooth',block:'center'});}));
+document.getElementById('next').onclick=()=>show(i+1);document.getElementById('prev').onclick=()=>show(i-1);
+show(0);
+</script>
+</body>
+</html>
